@@ -14,8 +14,8 @@
     "ogc.ogc-utils.prov.w3c-prov-rdf"
   ],
   "dependsOn": [
-    "ogc.ogc-utils.prov.w3c-prov-rdf",
-    "ogc.cwl.v1_2_1.CWL"
+    "ogc.cwl.v1_2_1.CWL",
+    "ogc.ogc-utils.prov.w3c-prov-rdf"
   ],
   "hasFormat": [
     "ogc.profiles.prov.cwl.provenance"
@@ -172,11 +172,11 @@
           "transformResults": {
             "bblock-prov-schema": {
               "success": true,
-              "sizeBytes": 17746,
+              "sizeBytes": 17740,
               "url": "https://ogcincubator.github.io/prov-cwl/build/tests/profiles/prov/cwl/turtle/transforms/example_1_1.bblock-prov-schema.jsonld",
               "profilesValidation": {
                 "ogc.ogc-utils.prov": {
-                  "result": true,
+                  "result": false,
                   "report": "https://ogcincubator.github.io/prov-cwl/build/tests/profiles/prov/cwl/turtle/transforms/ogc.ogc-utils.prov/_report.json",
                   "upliftedFiles": {
                     "ttl": "https://ogcincubator.github.io/prov-cwl/build/tests/profiles/prov/cwl/turtle/transforms/ogc.ogc-utils.prov/example_1_1.bblock-prov-schema.ttl"
@@ -186,11 +186,11 @@
             },
             "bblock-prov-schema-json": {
               "success": true,
-              "sizeBytes": 16215,
+              "sizeBytes": 16209,
               "url": "https://ogcincubator.github.io/prov-cwl/build/tests/profiles/prov/cwl/turtle/transforms/example_1_1.bblock-prov-schema-json.json",
               "profilesValidation": {
                 "ogc.ogc-utils.prov": {
-                  "result": true,
+                  "result": false,
                   "report": "https://ogcincubator.github.io/prov-cwl/build/tests/profiles/prov/cwl/turtle/transforms/ogc.ogc-utils.prov/_report.json",
                   "upliftedFiles": {
                     "jsonld": "https://ogcincubator.github.io/prov-cwl/build/tests/profiles/prov/cwl/turtle/transforms/ogc.ogc-utils.prov/example_1_1.bblock-prov-schema-json.jsonld",

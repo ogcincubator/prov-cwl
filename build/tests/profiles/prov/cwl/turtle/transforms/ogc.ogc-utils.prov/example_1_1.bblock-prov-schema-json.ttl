@@ -1,14 +1,16 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix ns1: <cwlprov:> .
-@prefix ns2: <wfdesc:> .
-@prefix ns3: <foaf:> .
-@prefix ns4: <sdo:> .
+@prefix ns2: <sdo:> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wf4ever: <http://purl.org/wf4ever/wf4ever#> .
+@prefix wfdesc: <http://purl.org/wf4ever/wfdesc#> .
+@prefix wfprov: <http://purl.org/wf4ever/wfprov#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<uuid:071d1b5c-1b2b-4995-a6e0-80821af85abd> a prov:Entity,
-        <wf4ever:File>,
-        <wfprov:Artifact> ;
+<uuid:071d1b5c-1b2b-4995-a6e0-80821af85abd> a wf4ever:File,
+        wfprov:Artifact,
+        prov:Entity ;
     ns1:basename "output.txt" ;
     ns1:nameext ".txt" ;
     ns1:nameroot "output" ;
@@ -24,23 +26,23 @@
 
 <https://orcid.org/0000-0001-9842-9718> a prov:Agent,
         prov:Person,
-        ns4:Person ;
+        ns2:Person ;
     rdfs:label "Stian Soiland-Reyes" ;
-    ns3:name "Stian Soiland-Reyes" ;
-    ns4:name "Stian Soiland-Reyes" .
+    foaf:name "Stian Soiland-Reyes" ;
+    ns2:name "Stian Soiland-Reyes" .
 
-<sha1:97fe1b50b4582cebc7d853796ebd62e3e163aa3f> a prov:Entity,
-        <wfprov:Artifact> .
+<sha1:97fe1b50b4582cebc7d853796ebd62e3e163aa3f> a wfprov:Artifact,
+        prov:Entity .
 
-<sha1:b9214658cc453331b62c2282b772a5c063dbd284> a prov:Entity,
-        <wfprov:Artifact> .
+<sha1:b9214658cc453331b62c2282b772a5c063dbd284> a wfprov:Artifact,
+        prov:Entity .
 
 <uuid:4ab5a3fe-e481-4f7f-98c4-af8e5dfccb93> a prov:Entity ;
     prov:value true .
 
-<uuid:6e84364f-faa9-4a27-aaba-5e4b80d9564b> a prov:Entity,
-        <wf4ever:File>,
-        <wfprov:Artifact> ;
+<uuid:6e84364f-faa9-4a27-aaba-5e4b80d9564b> a wf4ever:File,
+        wfprov:Artifact,
+        prov:Entity ;
     ns1:basename "whale.txt" ;
     ns1:nameext ".txt" ;
     ns1:nameroot "whale" ;
@@ -54,8 +56,8 @@
     rdfs:label "Container execution of image debian:8" ;
     ns1:image "debian:8" .
 
-<uuid:d7e8b17e-2d80-4c42-a797-bc3628f52c44> a prov:Activity,
-        <wfprov:ProcessRun> ;
+<uuid:d7e8b17e-2d80-4c42-a797-bc3628f52c44> a wfprov:ProcessRun,
+        prov:Activity ;
     rdfs:label "Run of workflow/packed.cwl#main/sorted" ;
     prov:qualifiedAssociation [ a prov:Association ;
             prov:hadPlan <wf:main/sorted> ] ;
@@ -66,13 +68,13 @@
             prov:atTime "2018-10-25T15:46:36.975235"^^xsd:dateTime ;
             prov:hadActivity <uuid:1f767ad4-ac52-4623-b5bc-dd9faf2b869f> ] ;
     prov:qualifiedUsage [ a prov:Usage ;
-            prov:atTime "2018-10-25T15:46:37.067604"^^xsd:dateTime ;
-            prov:entity <uuid:feabfc2c-e5eb-49d0-ad5c-c19076482265> ;
-            prov:hadRole <wf:main/sorted/input> ],
-        [ a prov:Usage ;
             prov:atTime "2018-10-25T15:46:37.067864"^^xsd:dateTime ;
             prov:entity <uuid:4ab5a3fe-e481-4f7f-98c4-af8e5dfccb93> ;
-            prov:hadRole <wf:main/sorted/reverse> ] ;
+            prov:hadRole <wf:main/sorted/reverse> ],
+        [ a prov:Usage ;
+            prov:atTime "2018-10-25T15:46:37.067604"^^xsd:dateTime ;
+            prov:entity <uuid:feabfc2c-e5eb-49d0-ad5c-c19076482265> ;
+            prov:hadRole <wf:main/sorted/input> ] ;
     prov:wasAssociatedWith <uuid:ac9c1653-4291-47bc-86f8-6dedcff13519>,
         <uuid:ba0fe122-124e-417b-8a2a-95e721320a2d> .
 
@@ -84,8 +86,8 @@
     rdfs:label "Container execution of image debian:8" ;
     ns1:image "debian:8" .
 
-<uuid:f81dd60b-46db-4e58-b9f9-5606de1f10de> a prov:Activity,
-        <wfprov:ProcessRun> ;
+<uuid:f81dd60b-46db-4e58-b9f9-5606de1f10de> a wfprov:ProcessRun,
+        prov:Activity ;
     rdfs:label "Run of workflow/packed.cwl#main/rev" ;
     prov:qualifiedAssociation [ a prov:Association ;
             prov:hadPlan <wf:main/rev> ] ;
@@ -102,17 +104,17 @@
     prov:wasAssociatedWith <uuid:ac9c1653-4291-47bc-86f8-6dedcff13519>,
         <uuid:f5ce6344-3b3b-4653-84fd-1f5abfa57fb0> .
 
-<uuid:fe16801a-7995-4968-a8bb-5e9d46255bb7> a prov:Entity,
-        <wf4ever:File>,
-        <wfprov:Artifact> ;
+<uuid:fe16801a-7995-4968-a8bb-5e9d46255bb7> a wf4ever:File,
+        wfprov:Artifact,
+        prov:Entity ;
     ns1:basename "whale.txt" ;
     ns1:nameext ".txt" ;
     ns1:nameroot "whale" ;
     prov:specializationOf <sha1:327fc7aedf4f6b69a42a7c8b808dc5a7aff61376> .
 
-<uuid:feabfc2c-e5eb-49d0-ad5c-c19076482265> a prov:Entity,
-        <wf4ever:File>,
-        <wfprov:Artifact> ;
+<uuid:feabfc2c-e5eb-49d0-ad5c-c19076482265> a wf4ever:File,
+        wfprov:Artifact,
+        prov:Entity ;
     ns1:basename "output.txt" ;
     ns1:nameext ".txt" ;
     ns1:nameroot "output" ;
@@ -122,26 +124,26 @@
             prov:hadRole <wf:main/rev/output> ] ;
     prov:specializationOf <sha1:97fe1b50b4582cebc7d853796ebd62e3e163aa3f> .
 
-<wf:main> a prov:Entity,
-        prov:Plan,
-        ns2:Workflow ;
+<wf:main> a wfdesc:Workflow,
+        prov:Entity,
+        prov:Plan ;
     rdfs:label "Prospective provenance" ;
-    ns2:hasSubProcess <wf:main/rev>,
+    wfdesc:hasSubProcess <wf:main/rev>,
         <wf:main/sorted> .
 
-<sha1:327fc7aedf4f6b69a42a7c8b808dc5a7aff61376> a prov:Entity,
-        <wfprov:Artifact> .
+<sha1:327fc7aedf4f6b69a42a7c8b808dc5a7aff61376> a wfprov:Artifact,
+        prov:Entity .
 
-<wf:main/rev> a prov:Entity,
-        prov:Plan,
-        ns2:Process .
+<wf:main/rev> a wfdesc:Process,
+        prov:Entity,
+        prov:Plan .
 
-<wf:main/sorted> a prov:Entity,
-        prov:Plan,
-        ns2:Process .
+<wf:main/sorted> a wfdesc:Process,
+        prov:Entity,
+        prov:Plan .
 
-<uuid:1f767ad4-ac52-4623-b5bc-dd9faf2b869f> a prov:Activity,
-        <wfprov:WorkflowRun> ;
+<uuid:1f767ad4-ac52-4623-b5bc-dd9faf2b869f> a wfprov:WorkflowRun,
+        prov:Activity ;
     rdfs:label "Run of workflow/packed.cwl#main" ;
     prov:qualifiedAssociation [ a prov:Association ;
             prov:hadPlan <wf:main> ] ;
@@ -162,9 +164,9 @@
     prov:startedAtTime "2018-10-25T15:46:35.211026"^^xsd:dateTime ;
     prov:wasAssociatedWith <uuid:ac9c1653-4291-47bc-86f8-6dedcff13519> .
 
-<uuid:ac9c1653-4291-47bc-86f8-6dedcff13519> a prov:Agent,
-        prov:SoftwareAgent,
-        <wfprov:WorkflowEngine> ;
+<uuid:ac9c1653-4291-47bc-86f8-6dedcff13519> a wfprov:WorkflowEngine,
+        prov:Agent,
+        prov:SoftwareAgent ;
     rdfs:label "cwltool 1.0.20181012180214" ;
     prov:qualifiedStart [ a prov:Start ;
             prov:atTime "2018-10-25T15:46:35.210973"^^xsd:dateTime ;

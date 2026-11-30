@@ -2,8 +2,8 @@
 @prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-@prefix ns1: <http://www.iana.org/assignments/> .
-@prefix ns2: <http://www.w3.org/ns/oa#> .
+@prefix ns1: <http://www.w3.org/ns/oa#> .
+@prefix ns2: <http://www.iana.org/assignments/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix prof: <http://www.w3.org/ns/dx/prof/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
@@ -21,10 +21,10 @@
     rdfs:label "CWL (Prov)" ;
     dct:abstract "Common Workflow Language - profile using PROV JSON schema building block."^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2023-04-05T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/prov-cwl/build/generateddocs/markdown/profiles/prov/cwl/provenance/index.md> ],
-        [ dct:format "text/html" ;
+    dct:description [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://ogcincubator.github.io/prov-cwl/bblock/ogc.profiles.prov.cwl.provenance> ],
+        [ dct:format "text/markdown" ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/prov-cwl/build/generateddocs/markdown/profiles/prov/cwl/provenance/index.md> ],
         [ dct:format "application/json" ;
             rdfs:isDefinedBy <https://ogcincubator.github.io/prov-cwl/build/generateddocs/json-full/profiles/prov/cwl/provenance/index.json> ] ;
     dct:hasFormat <https://ogcincubator.github.io/ogc.profiles.prov.cwl.turtle> ;
@@ -44,15 +44,15 @@
             dct:format "application/yaml" ;
             prof:hasArtifact <https://ogcincubator.github.io/prov-cwl/build/annotated/profiles/prov/cwl/provenance/schema.yaml> ;
             prof:hasRole role:schema ],
-        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
-            dct:format "application/ld+json" ;
-            prof:hasArtifact <https://ogcincubator.github.io/prov-cwl/build/annotated/profiles/prov/cwl/provenance/context.jsonld> ;
-            prof:hasRole role:mapping ],
         [ dct:conformsTo shacl: ;
             dct:format "text/turtle" ;
             rdfs:seeAlso <bblocks://ogc.model.cross-domain.prov> ;
             prof:hasArtifact <https://ogcincubator.github.io/cross-domain-model/_sources/prov/shapes.shacl> ;
-            prof:hasRole role:validation ] ;
+            prof:hasRole role:validation ],
+        [ dct:conformsTo <https://www.w3.org/TR/json-ld11/> ;
+            dct:format "application/ld+json" ;
+            prof:hasArtifact <https://ogcincubator.github.io/prov-cwl/build/annotated/profiles/prov/cwl/provenance/context.jsonld> ;
+            prof:hasRole role:mapping ] ;
     prof:isProfileOf <bblocks://ogc.ogc-utils.prov>,
         <bblocks://ogc.ogc-utils.prov.w3c-prov-jsonld> ;
     bblocks:dependsOn <bblocks://ogc.cwl.v1_2_1.CWL>,
@@ -61,7 +61,7 @@
     bblocks:hasSourceJsonLdContext <https://ogcincubator.github.io/prov-cwl/_sources/provenance/context.jsonld> ;
     bblocks:scope <http://www.opengis.net/def/bblocks/scope/unstable> ;
     bblocks:status <http://www.opengis.net/def/status/under-development> ;
-    bblocks:validationPassed true .
+    bblocks:validationPassed false .
 
 <bblocks://ogc.profiles.prov.cwl.turtle> a skos:Concept,
         dcat:Dataset,
@@ -70,12 +70,12 @@
     rdfs:label "CWL (Prov) from Turtle" ;
     dct:abstract "Common Workflow Language - profile from cwltool RDF output"^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
     dct:created "2025-12-15T00:00:00+00:00"^^xsd:dateTime ;
-    dct:description [ dct:format "text/html" ;
+    dct:description [ dct:format "application/json" ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/prov-cwl/build/generateddocs/json-full/profiles/prov/cwl/turtle/index.json> ],
+        [ dct:format "text/html" ;
             rdfs:isDefinedBy <https://ogcincubator.github.io/prov-cwl/bblock/ogc.profiles.prov.cwl.turtle> ],
         [ dct:format "text/markdown" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/prov-cwl/build/generateddocs/markdown/profiles/prov/cwl/turtle/index.md> ],
-        [ dct:format "application/json" ;
-            rdfs:isDefinedBy <https://ogcincubator.github.io/prov-cwl/build/generateddocs/json-full/profiles/prov/cwl/turtle/index.json> ] ;
+            rdfs:isDefinedBy <https://ogcincubator.github.io/prov-cwl/build/generateddocs/markdown/profiles/prov/cwl/turtle/index.md> ] ;
     dct:hasFormat <https://ogcincubator.github.io/ogc.profiles.prov.cwl.provenance> ;
     dct:hasVersion "0.1" ;
     dct:modified "2026-09-28"^^xsd:date ;
@@ -101,18 +101,18 @@
 
 <https://ogcincubator.github.io/prov-cwl/build/bblocks.ttl> a prov:Entity ;
     dct:format "text/turtle" ;
-    prov:wasAttributedTo _:N5b41eaa4487f44e1916e469066351ab5 ;
+    prov:wasAttributedTo _:N5ba3ceea156c49508997736c12722c7a ;
     prov:wasGeneratedBy [ a prov:Activity ;
-            prov:endedAtTime "2026-09-28T21:03:10.791738"^^xsd:dateTime ;
-            prov:startedAtTime "2026-09-28T21:03:10.598264"^^xsd:dateTime ;
+            prov:endedAtTime "2026-11-30T11:35:20.385625"^^xsd:dateTime ;
+            prov:startedAtTime "2026-11-30T11:35:20.245709"^^xsd:dateTime ;
             prov:used [ a prov:Entity ;
-                    dct:format "application/yaml" ;
-                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ],
-                [ a prov:Entity ;
                     dct:format "application/json" ;
-                    dct:hasVersion "git:09d0cf6a262bc69d6f02d3802aacce5f0eb89a01" ;
-                    rdfs:seeAlso <https://ogcincubator.github.io/prov-cwl/build/register.json> ] ;
-            prov:wasAssociatedWith _:N5b41eaa4487f44e1916e469066351ab5 ] .
+                    dct:hasVersion "git:e40f59043698facaada8c26376abf1136c216de3" ;
+                    rdfs:seeAlso <https://ogcincubator.github.io/prov-cwl/build/register.json> ],
+                [ a prov:Entity ;
+                    dct:format "application/yaml" ;
+                    rdfs:seeAlso <file:///src/ogc/bblocks/register-context.yaml> ] ;
+            prov:wasAssociatedWith _:N5ba3ceea156c49508997736c12722c7a ] .
 
 <https://ogcincubator.github.io/prov-cwl/> a skos:ConceptScheme,
         dcat:Catalog,
@@ -124,7 +124,7 @@
 
 This bblock is an initial test that the PROV schema can be extended to support such a profile.
 """^^<https://www.w3.org/ns/iana/media-types/text/markdown> ;
-    dct:modified "2026-09-28T21:03:00.846347"^^xsd:dateTime ;
+    dct:modified "2026-11-30T11:35:10.780975"^^xsd:dateTime ;
     owl:imports <https://ogcincubator.github.io/bblock-prov-schema/build/register.json>,
         <https://ogcincubator.github.io/bblocks-cwl/build/register.json>,
         <https://ogcincubator.github.io/bblocks-prov-jsonld-alt/build/register.json>,
@@ -134,22 +134,22 @@ This bblock is an initial test that the PROV schema can be extended to support s
     skos:prefLabel "Building Blocks - Common Workflow Language Profile of PROV" ;
     prof:hasResource [ rdfs:label "This Building Blocks Register in JSON-LD format" ;
             dct:type "application/ld+json" ;
-            ns1:relation <http://www.iana.org/assignments/relation/self> ;
-            ns2:hasTarget <https://ogcincubator.github.io/prov-cwl/build/bblocks.jsonld> ],
+            ns2:relation <http://www.iana.org/assignments/relation/self> ;
+            ns1:hasTarget <https://ogcincubator.github.io/prov-cwl/build/bblocks.jsonld> ],
         [ rdfs:label "This Building Blocks Register in RDF Turtle format" ;
             dct:type "text/turtle" ;
-            ns1:relation <http://www.iana.org/assignments/relation/self> ;
-            ns2:hasTarget <https://ogcincubator.github.io/prov-cwl/build/bblocks.ttl> ],
+            ns2:relation <http://www.iana.org/assignments/relation/self> ;
+            ns1:hasTarget <https://ogcincubator.github.io/prov-cwl/build/bblocks.ttl> ],
         [ rdfs:label "This Building Blocks Register in JSON format" ;
             dct:type "application/json" ;
-            ns1:relation <http://www.iana.org/assignments/relation/self> ;
-            ns2:hasTarget <https://ogcincubator.github.io/prov-cwl/build/register.json> ] ;
+            ns2:relation <http://www.iana.org/assignments/relation/self> ;
+            ns1:hasTarget <https://ogcincubator.github.io/prov-cwl/build/register.json> ] ;
     foaf:homepage <https://ogcincubator.github.io/prov-cwl/> ;
     bblocks:hasValidationReport <https://ogcincubator.github.io/prov-cwl/build/tests/report.html> .
 
-_:N5b41eaa4487f44e1916e469066351ab5 a prov:Agent,
+_:N5ba3ceea156c49508997736c12722c7a a prov:Agent,
         schema:SoftwareApplication ;
     rdfs:label "OGC-NA tools" ;
-    dct:hasVersion "0.5.35.dev2+g67607e7aa" ;
+    dct:hasVersion "0.6.0" ;
     rdfs:seeAlso <https://github.com/opengeospatial/ogc-na-tools> .
 

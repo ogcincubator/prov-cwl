@@ -78,13 +78,13 @@ uuid:d7e8b17e-2d80-4c42-a797-bc3628f52c44 a wfprov:ProcessRun,
             prov:atTime "2018-10-25T15:46:36.975235"^^xsd:dateTime ;
             prov:hadActivity uuid:1f767ad4-ac52-4623-b5bc-dd9faf2b869f ] ;
     prov:qualifiedUsage [ a prov:Usage ;
-            prov:atTime "2018-10-25T15:46:37.067864"^^xsd:dateTime ;
-            prov:entity uuid:4ab5a3fe-e481-4f7f-98c4-af8e5dfccb93 ;
-            prov:hadRole <arcp://uuid,1f767ad4-ac52-4623-b5bc-dd9faf2b869f/workflow/packed.cwl#main/sorted/reverse> ],
-        [ a prov:Usage ;
             prov:atTime "2018-10-25T15:46:37.067604"^^xsd:dateTime ;
             prov:entity uuid:feabfc2c-e5eb-49d0-ad5c-c19076482265 ;
-            prov:hadRole <arcp://uuid,1f767ad4-ac52-4623-b5bc-dd9faf2b869f/workflow/packed.cwl#main/sorted/input> ] ;
+            prov:hadRole <arcp://uuid,1f767ad4-ac52-4623-b5bc-dd9faf2b869f/workflow/packed.cwl#main/sorted/input> ],
+        [ a prov:Usage ;
+            prov:atTime "2018-10-25T15:46:37.067864"^^xsd:dateTime ;
+            prov:entity uuid:4ab5a3fe-e481-4f7f-98c4-af8e5dfccb93 ;
+            prov:hadRole <arcp://uuid,1f767ad4-ac52-4623-b5bc-dd9faf2b869f/workflow/packed.cwl#main/sorted/reverse> ] ;
     prov:wasAssociatedWith uuid:ac9c1653-4291-47bc-86f8-6dedcff13519,
         uuid:ba0fe122-124e-417b-8a2a-95e721320a2d .
 
